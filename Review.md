@@ -10,8 +10,10 @@ The plotting functions borrow heavily from the GWTC-3 catalog paper plotting scr
 
 These are temporary instructions. The current data release does not contain the m1/m2 contours. Once we update the data release the m1/m2 contours will be added to `contour_data.tar.gz` and the app will take the contours directly from the zenodo release. 
 
+Running the app locally and downloading the data: 
 
-* Clone the [app repository](https://github.com/hannahm8/gw-contour-plotter)
-* Check out the [dev-m1m2 branch](https://github.com/hannahm8/gw-contour-plotter/tree/dev-m1m2)
-* Download the contour data from the cluster: `ldas-grid.ligo.caltech.edu:/home/isobel.romero-shaw/o3b-cbc-catalog/scripts/plotting/contour_data/`
-* Move the `contour_data` directory into the `gw_contour_plotter` directory
+1. Clone the [app repository](https://github.com/hannahm8/gw-contour-plotter)
+2. Check out the [dev-m1m2 branch](https://github.com/hannahm8/gw-contour-plotter/tree/dev-m1m2)
+3. Download the contour data from the cluster: `ldas-grid.ligo.caltech.edu:/home/isobel.romero-shaw/o3b-cbc-catalog/scripts/plotting/contour_data/`
+4. Move the `contour_data` directory into the `gw_contour_plotter` directory
+5. See [here](https://github.com/hannahm8/gw-contour-plotter/blob/main/requirements.txt) for requirements and run using `streamlit run app.py`
