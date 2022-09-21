@@ -13,5 +13,5 @@ These are temporary instructions. The current data release does not contain the 
 
 * Clone the [app repository](https://github.com/hannahm8/gw-contour-plotter)
 * Check out the [dev-m1m2 branch](https://github.com/hannahm8/gw-contour-plotter/tree/dev-m1m2)
-* Download the contour data from **to do!!!!!**
-* Move the contour directory into **to do!!!!!**
+* Download the contour data from the cluster: `ldas-grid.ligo.caltech.edu:/home/isobel.romero-shaw/o3b-cbc-catalog/scripts/plotting/contour_data/`
+* Move the `contour_data` directory into the `gw_contour_plotter` directory
