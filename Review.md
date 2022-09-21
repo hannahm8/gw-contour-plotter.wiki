@@ -1,7 +1,17 @@
 # Collecting things for review. 
 
-We are using data from the Gravitational-Wave Transient Catalog 3 (GWTC-3) data release. The data product we use is contour_data.tar.gz from the [parameter estimation release](doi.org/10.5281/zenodo.5546662) on Zenodo. 
+We are using data from the Gravitational-Wave Transient Catalog 3 (GWTC-3) data release. The data product we use is `contour_data.tar.gz` from the [parameter estimation release](doi.org/10.5281/zenodo.5546662) on Zenodo. 
 
 **Aim of this app:** to make it easy for people to create their own custom versions of Figures 8 and 9 in the [GWTC-3 paper](https://arxiv.org/abs/2111.03606). Users can choose which events to plot and which to highlight in colour. 
 
 The plotting functions borrow heavily from the GWTC-3 catalog paper plotting scripts, which can be found [here](https://git.ligo.org/publications/O3/o3b-cbc-catalog/-/tree/master/scripts/plotting). 
+
+## How to use the app at the moment
+
+These are temporary instructions. The current data release does not contain the m1/m2 contours. Once we update the data release the m1/m2 contours will be added to `contour_data.tar.gz` and the app will take the contours directly from the zenodo release. 
+
+
+* Clone the [app repository](https://github.com/hannahm8/gw-contour-plotter)
+* Check out the [dev-m1m2 branch](https://github.com/hannahm8/gw-contour-plotter/tree/dev-m1m2)
+* Download the contour data from **to do!!!!!**
+* Move the contour directory into **to do!!!!!**
