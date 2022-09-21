@@ -1,4 +1,4 @@
-Collecting things for review. 
+# Collecting things for review. 
 
 We are using data from the Gravitational-Wave Transient Catalog 3 (GWTC-3) data release. The data product we use is contour_data.tar.gz from the [parameter estimation release](doi.org/10.5281/zenodo.5546662) on Zenodo. 
 
